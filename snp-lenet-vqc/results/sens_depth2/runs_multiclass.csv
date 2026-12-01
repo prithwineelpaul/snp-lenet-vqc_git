@@ -1,0 +1,4 @@
+task,dataset,variant,seed,best_val_acc,best_epoch,test_acc,test_loss,params_classical,params_quantum,train_time_s,snp_reference_verified,snp_firing_per_img,snp_forgetting_per_img,snp_steps_per_img
+multiclass,MNIST,full,0,0.974,14,0.9751,0.07952868424281478,62307,48,1557.2,True,62.5907,4.339,11.1226
+multiclass,MNIST,full,1,0.9756666666666667,13,0.978,0.07523465532176196,62307,48,1554.8,True,124.388,4.7639,12.8206
+multiclass,MNIST,full,2,0.9735,15,0.9756,0.08365557875856758,62307,48,1552.5,True,91.2654,4.74,12.5699

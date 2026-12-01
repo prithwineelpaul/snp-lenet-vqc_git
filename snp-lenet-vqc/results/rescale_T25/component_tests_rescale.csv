@@ -1,0 +1,9 @@
+dataset,a,b,question,n,diff_pp,ci_lo,ci_hi,d_z,p,p_holm,verdict
+FashionMNIST,full_affine,full,learnable angle scaling on VQC input,5,-0.049999999999998934,-0.8103101144855539,0.710310114485556,-0.08165510194770205,0.8640030788878575,1.0,no effect detected
+FashionMNIST,full_bn,full,standardised (BN + sigmoid) VQC input,5,-0.1619999999999977,-0.659626958463869,0.3356269584638736,-0.40421758565881877,0.4171840307610096,1.0,no effect detected
+FashionMNIST,learn_full_affine,learn_full,"learnable angle scaling, learnable Pi",5,0.4039999999999999,-0.22812771476653193,1.0361277147665318,0.79356155972309,0.15065445279097692,0.7175341039251121,no effect detected
+FashionMNIST,classical_matched_affine,classical_matched,same affine before classical head (control),5,-0.07399999999999851,-0.47467479483273767,0.32667479483274064,-0.2293209781399733,0.6351257944880659,1.0,no effect detected
+FashionMNIST,full_affine,classical_matched_affine,"VQC vs matched classical, both rescaled",5,-0.42200000000000015,-0.9109539765165964,0.06695397651659613,-1.0716391161698722,0.07465880961197668,0.5226116672838368,no effect detected
+FashionMNIST,full_affine,no_vqc,rescaled VQC vs Pi-only linear readout,5,-0.5180000000000007,-1.1270738449029287,0.09107384490292736,-1.0559999521438324,0.0775539147943236,0.5226116672838368,no effect detected
+FashionMNIST,full_bn,no_vqc,standardised VQC vs Pi-only linear readout,5,-0.6299999999999994,-0.9668549985593818,-0.29314500144061706,-2.3222108094396403,0.006549238836799678,0.05239391069439742,no effect detected
+FashionMNIST,learn_full_affine,learn_no_vqc,rescaled VQC on learnable Pi vs Pi-only,5,-0.24199999999999777,-0.6119450315024204,0.12794503150242487,-0.8122360404327824,0.14350682078502242,0.7175341039251121,no effect detected

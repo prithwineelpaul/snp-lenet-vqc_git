@@ -1,0 +1,2 @@
+dataset,variant,test_acc_mean,test_acc_std,n_seeds,params_classical,params_quantum,train_time_s
+MNIST,full,95.57666666666668,0.43500957843860716,3,62307,72,1570.3333333333333

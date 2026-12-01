@@ -1,0 +1,8 @@
+dataset,variant,test_acc_mean,test_acc_std,n_seeds,params_classical,params_quantum,train_time_s
+MNIST,ann_lenet,50.0,,1,61706,0,0.2
+MNIST,classical_matched,20.703125,,1,62379,0,1.1
+MNIST,full,14.453125,,1,62307,72,3.3
+MNIST,full_qcnn,8.59375,,1,62267,49,4.6
+MNIST,no_snp,11.9140625,,1,62307,72,1.8
+MNIST,no_vqc,18.5546875,,1,62307,0,1.2
+MNIST,snn_readout,19.3359375,,1,62387,0,1.0

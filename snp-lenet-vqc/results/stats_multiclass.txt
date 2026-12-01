@@ -1,0 +1,54 @@
+
+[multiclass] MNIST: Friedman chi2=93.17, p=3.97e-15 (n_seeds=10)
+  average rank (1 = best): ann_lenet_at 1.05, ann_lenet 2.05, ann_bottleneck 2.90, snn_readout 5.20, no_vqc 5.65, classical_matched 6.65, learn_no_vqc 7.00, no_snp 7.75, learn_full 8.75, full 8.85, lif_readout 10.15, full_qcnn 12.00
+  snn_readout - ann_bottleneck     = -0.54 pp  Wilcoxon p=0.00195  Holm p=0.0215
+  snn_readout - ann_lenet          = -0.77 pp  Wilcoxon p=0.00195  Holm p=0.0215
+  snn_readout - ann_lenet_at       = -0.89 pp  Wilcoxon p=0.00195  Holm p=0.0215
+  snn_readout - classical_matched  = +0.14 pp  Wilcoxon p=0.0469  Holm p=0.141
+  snn_readout - full               = +0.30 pp  Wilcoxon p=0.00391  Holm p=0.0234
+  snn_readout - full_qcnn          = +1.04 pp  Wilcoxon p=0.00195  Holm p=0.0215
+  snn_readout - learn_full         = +0.24 pp  Wilcoxon p=0.00391  Holm p=0.0234
+  snn_readout - learn_no_vqc       = +0.09 pp  Wilcoxon p=0.193  Holm p=0.387
+  snn_readout - lif_readout        = +0.41 pp  Wilcoxon p=0.00195  Holm p=0.0215
+  snn_readout - no_snp             = +0.20 pp  Wilcoxon p=0.00977  Holm p=0.0391
+  snn_readout - no_vqc             = +0.07 pp  Wilcoxon p=0.193  Holm p=0.387
+
+[multiclass] FashionMNIST: Friedman chi2=89.47, p=2.12e-14 (n_seeds=10)
+  average rank (1 = best): ann_lenet 1.00, ann_bottleneck 2.00, learn_no_vqc 4.75, snn_readout 5.00, classical_matched 5.30, no_vqc 6.20, no_snp 6.50, full 7.60, learn_full 7.80, lif_readout 8.85, full_qcnn 11.00, ann_lenet_at 12.00
+  snn_readout - ann_bottleneck     = -3.80 pp  Wilcoxon p=0.00195  Holm p=0.0215
+  snn_readout - ann_lenet          = -4.41 pp  Wilcoxon p=0.00195  Holm p=0.0215
+  snn_readout - ann_lenet_at       = +5.62 pp  Wilcoxon p=0.00195  Holm p=0.0215
+  snn_readout - classical_matched  = +0.14 pp  Wilcoxon p=0.322  Holm p=0.645
+  snn_readout - full               = +0.51 pp  Wilcoxon p=0.00391  Holm p=0.0273
+  snn_readout - full_qcnn          = +2.51 pp  Wilcoxon p=0.00195  Holm p=0.0215
+  snn_readout - learn_full         = +0.61 pp  Wilcoxon p=0.00586  Holm p=0.0293
+  snn_readout - learn_no_vqc       = +0.01 pp  Wilcoxon p=0.846  Holm p=0.846
+  snn_readout - lif_readout        = +0.98 pp  Wilcoxon p=0.00391  Holm p=0.0273
+  snn_readout - no_snp             = +0.33 pp  Wilcoxon p=0.0645  Holm p=0.258
+  snn_readout - no_vqc             = +0.34 pp  Wilcoxon p=0.0645  Holm p=0.258
+
+[multiclass] CIFAR10: Friedman chi2=36.22, p=7.7e-05 (n_seeds=5)
+  average rank (1 = best): ann_lenet 1.00, ann_bottleneck 2.00, learn_no_vqc 4.90, classical_matched 5.40, no_snp 5.90, lif_readout 6.20, no_vqc 6.20, snn_readout 6.60, learn_full 8.20, full 8.60, full_qcnn 11.00
+  snn_readout - ann_bottleneck     = -7.82 pp  paired t (n<6; Wilcoxon underpowered) p=0.000633  Holm p=0.00569
+  snn_readout - ann_lenet          = -10.18 pp  paired t (n<6; Wilcoxon underpowered) p=0.000284  Holm p=0.00284
+  snn_readout - classical_matched  = -1.09 pp  paired t (n<6; Wilcoxon underpowered) p=0.278  Holm p=1
+  snn_readout - full               = +0.96 pp  paired t (n<6; Wilcoxon underpowered) p=0.152  Holm p=0.974
+  snn_readout - full_qcnn          = +9.03 pp  paired t (n<6; Wilcoxon underpowered) p=0.0213  Holm p=0.17
+  snn_readout - learn_full         = +0.33 pp  paired t (n<6; Wilcoxon underpowered) p=0.426  Holm p=1
+  snn_readout - learn_no_vqc       = -1.44 pp  paired t (n<6; Wilcoxon underpowered) p=0.139  Holm p=0.974
+  snn_readout - lif_readout        = -0.25 pp  paired t (n<6; Wilcoxon underpowered) p=0.835  Holm p=1
+  snn_readout - no_snp             = -0.68 pp  paired t (n<6; Wilcoxon underpowered) p=0.359  Holm p=1
+  snn_readout - no_vqc             = -0.81 pp  paired t (n<6; Wilcoxon underpowered) p=0.538  Holm p=1
+
+[multiclass] KMNIST: Friedman chi2=40.80, p=1.22e-05 (n_seeds=5)
+  average rank (1 = best): ann_lenet 1.00, ann_bottleneck 2.00, snn_readout 3.60, learn_no_vqc 5.40, no_vqc 5.40, classical_matched 5.80, lif_readout 7.20, learn_full 7.40, no_snp 8.20, full 9.00, full_qcnn 11.00
+  snn_readout - ann_bottleneck     = -2.24 pp  paired t (n<6; Wilcoxon underpowered) p=0.00263  Holm p=0.0211
+  snn_readout - ann_lenet          = -3.38 pp  paired t (n<6; Wilcoxon underpowered) p=0.000167  Holm p=0.00167
+  snn_readout - classical_matched  = +0.74 pp  paired t (n<6; Wilcoxon underpowered) p=0.0837  Holm p=0.251
+  snn_readout - full               = +1.49 pp  paired t (n<6; Wilcoxon underpowered) p=0.0228  Holm p=0.114
+  snn_readout - full_qcnn          = +3.66 pp  paired t (n<6; Wilcoxon underpowered) p=0.00143  Holm p=0.0128
+  snn_readout - learn_full         = +1.01 pp  paired t (n<6; Wilcoxon underpowered) p=0.0447  Holm p=0.179
+  snn_readout - learn_no_vqc       = +0.50 pp  paired t (n<6; Wilcoxon underpowered) p=0.215  Holm p=0.325
+  snn_readout - lif_readout        = +1.08 pp  paired t (n<6; Wilcoxon underpowered) p=0.00475  Holm p=0.0333
+  snn_readout - no_snp             = +1.21 pp  paired t (n<6; Wilcoxon underpowered) p=0.0075  Holm p=0.045
+  snn_readout - no_vqc             = +0.52 pp  paired t (n<6; Wilcoxon underpowered) p=0.162  Holm p=0.325

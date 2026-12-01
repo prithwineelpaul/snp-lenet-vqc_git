@@ -1,0 +1,5 @@
+FashionMNIST  full - ann_bottleneck     = -1.63 pp  (paired t, n=5, p=0.000441)
+FashionMNIST  full - classical_matched  = -0.45 pp  (paired t, n=5, p=0.00453)
+FashionMNIST  full - learn_no_vqc       = -0.41 pp  (paired t, n=5, p=0.143)
+FashionMNIST  full - no_vqc             = -0.47 pp  (paired t, n=5, p=0.0264)
+FashionMNIST  full - snn_readout        = -0.09 pp  (paired t, n=5, p=0.508)

@@ -1,0 +1,19 @@
+# datasets (downloaded by torchvision)
+data/
+# model checkpoints: large, published as a GitHub Release asset instead
+ckpt/
+*.pt
+*.pth
+checkpoints*.zip
+# fresh runs
+snp_vqc_results/
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+task,dataset,variant,seed,best_val_acc,best_epoch,test_acc,test_loss,params_classical,params_quantum,train_time_s,snp_reference_verified,snp_firing_per_img,snp_forgetting_per_img,snp_steps_per_img
+multiclass,MNIST,full,0,0.1484375,1,0.14453125,3.431604743003845,62307,72,3.3,True,66.375,3.03125,13.923828125
+multiclass,MNIST,full_qcnn,0,0.08203125,1,0.0859375,3.482554018497467,62267,49,4.6,True,83.578125,3.611328125,14.138671875
+multiclass,MNIST,no_snp,0,0.1171875,1,0.119140625,3.6138239204883575,62307,72,1.8,True,,,
+multiclass,MNIST,no_vqc,0,0.20703125,1,0.185546875,2.414256662130356,62307,0,1.2,True,92.548828125,2.470703125,14.16015625
+multiclass,MNIST,classical_matched,0,0.203125,1,0.20703125,3.269090473651886,62379,0,1.1,True,57.66015625,1.583984375,13.580078125
+multiclass,MNIST,snn_readout,0,0.2109375,1,0.193359375,3.1538082361221313,62387,0,1.0,True,,,
+multiclass,MNIST,ann_lenet,0,0.52734375,1,0.5,1.9176931381225586,61706,0,0.2,True,,,

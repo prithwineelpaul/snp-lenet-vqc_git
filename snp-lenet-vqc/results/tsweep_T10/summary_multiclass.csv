@@ -1,0 +1,7 @@
+dataset,variant,test_acc_mean,test_acc_std,n_seeds,params_classical,params_quantum,train_time_s
+FashionMNIST,ann_bottleneck,88.844,0.10014988766843007,5,62442,0,184.34
+FashionMNIST,classical_matched,78.98799999999999,1.0272633547440508,5,62379,0,799.28
+FashionMNIST,full,79.146,0.9180849633884648,5,62307,72,1592.92
+FashionMNIST,learn_no_vqc,79.99199999999999,0.9585249083878823,5,62459,0,724.72
+FashionMNIST,no_vqc,79.386,0.6516747655080678,5,62307,0,794.54
+FashionMNIST,snn_readout,80.456,0.4430914126904341,5,62387,0,651.76

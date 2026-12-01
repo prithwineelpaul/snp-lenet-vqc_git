@@ -1,0 +1,11 @@
+# Install PyTorch with CUDA first if you have a GPU: https://pytorch.org/get-started/locally/
+torch>=2.0
+torchvision>=0.15
+pennylane>=0.35
+numpy
+pandas
+scipy
+matplotlib
+jupyter
+# Optional, only for `autoattack` (N4b):
+# autoattack @ https://github.com/fra31/auto-attack/archive/refs/heads/master.zip

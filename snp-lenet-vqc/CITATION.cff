@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+title: "SN P-LeNet with a formal spiking neural P system and a variational quantum head"
+type: software
+authors:
+  - family-names: Paul
+    given-names: Prithwineel
+    affiliation: "Institute of Engineering and Management (IEM) / University of Engineering and Management (UEM), Kolkata, India"
+  # add co-authors here
+license: MIT
+date-released: 2026-12-01
+keywords:
+  - spiking neural P systems
+  - membrane computing
+  - spiking neural networks
+  - variational quantum circuits
+  - hybrid quantum-classical
+  - LeNet
