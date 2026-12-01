@@ -8,7 +8,7 @@ Code, results and statistics for a hybrid image classifier that chains
 
 The ablation grid separates the contribution of each component: the SN P neuron, the Π system (fixed or learnable), and the VQC/QCNN. It does this against parameter-matched classical heads, a rule-free receptive-field sum, a leaky LIF network and ANN LeNets, with paired Friedman / Wilcoxon–Holm statistics over 5–10 seeds.
 
-> Experiments were prepared for submission to *Neurocomputing* (Elsevier).
+
 
 ---
 
